@@ -1,0 +1,50 @@
+[
+    {
+        "signer_id": "SIG-BUDI-001",
+        "username": "budi",
+        "logged_in_at": "2026-12-18T07:07:23+01:00",
+        "ip_address": "::1",
+        "user_agent": "Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/159.0.0.0 Safari\/537.36",
+        "payload": {
+            "jabatan": "Staf Operasional",
+            "nama": "Budi Santoso",
+            "nik": "7371010101950001",
+            "signer_id": "SIG-BUDI-001",
+            "unit": "Divisi Teknologi",
+            "username": "budi"
+        },
+        "signature": "915949cafc134dc70f273b48e97ede930500f339bac20021f6af1d00c8f4a801"
+    },
+    {
+        "signer_id": "SIG-BUDI-001",
+        "username": "budi",
+        "logged_in_at": "2026-12-18T07:07:33+01:00",
+        "ip_address": "::1",
+        "user_agent": "Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/159.0.0.0 Safari\/537.36",
+        "payload": {
+            "jabatan": "Staf Operasional",
+            "nama": "Budi Santoso",
+            "nik": "7371010101950001",
+            "signer_id": "SIG-BUDI-001",
+            "unit": "Divisi Teknologi",
+            "username": "budi"
+        },
+        "signature": "915949cafc134dc70f273b48e97ede930500f339bac20021f6af1d00c8f4a801"
+    },
+    {
+        "signer_id": "SIG-BUDI-001",
+        "username": "budi",
+        "logged_in_at": "2026-12-18T07:12:16+01:00",
+        "ip_address": "::1",
+        "user_agent": "Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/159.0.0.0 Safari\/537.36",
+        "payload": {
+            "jabatan": "Staf Operasional",
+            "nama": "Budi Santoso",
+            "nik": "7371010101950001",
+            "signer_id": "SIG-BUDI-001",
+            "unit": "Divisi Teknologi",
+            "username": "budi"
+        },
+        "signature": "915949cafc134dc70f273b48e97ede930500f339bac20021f6af1d00c8f4a801"
+    }
+]

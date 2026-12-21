@@ -1,0 +1,86 @@
+[
+    {
+        "id_surat": "DOC-6A5BD358",
+        "nomor_surat": "SRT\/2026\/12\/303",
+        "tanggal_surat": "2026-12-18",
+        "perihal": "kadkadk",
+        "penerima": "Akadk",
+        "isi_surat": "kasfkak",
+        "marked_jabatan": "Manajer Operasional",
+        "signer": {
+            "jabatan": "Manajer Operasional",
+            "nama": "Budi Santoso",
+            "nik": "7371010101950001",
+            "signer_id": "SIG-BUDI-001",
+            "unit": "Divisi Teknologi",
+            "username": "budi"
+        },
+        "signature": "debf237ecabd37ae223073afe9121e7c81fe9d94496239ba50446b328c81d9c8",
+        "doc_sha256": "bbfe1be70cab1899cce0c34c9ce12a785e265ec02e7128d655237f9b10ac801f",
+        "created_by": "budi",
+        "created_at": "2026-12-18T07:13:08+01:00"
+    },
+    {
+        "id_surat": "DOC-3DA5DF77",
+        "nomor_surat": "SRT\/2026\/12\/303",
+        "tanggal_surat": "2026-12-18",
+        "perihal": "kadkadk",
+        "penerima": "Akadk",
+        "isi_surat": "kasfkak",
+        "marked_jabatan": "Manajer Operasional",
+        "signer": {
+            "jabatan": "Manajer Operasional",
+            "nama": "Budi Santoso",
+            "nik": "7371010101950001",
+            "signer_id": "SIG-BUDI-001",
+            "unit": "Divisi Teknologi",
+            "username": "budi"
+        },
+        "signature": "debf237ecabd37ae223073afe9121e7c81fe9d94496239ba50446b328c81d9c8",
+        "doc_sha256": "bbfe1be70cab1899cce0c34c9ce12a785e265ec02e7128d655237f9b10ac801f",
+        "created_by": "budi",
+        "created_at": "2026-12-18T07:15:13+01:00"
+    },
+    {
+        "id_surat": "DOC-B201F12F",
+        "nomor_surat": "SRT\/2026\/12\/950",
+        "tanggal_surat": "2026-12-18",
+        "perihal": "asgas",
+        "penerima": "safas",
+        "isi_surat": "asgsa",
+        "marked_jabatan": "Analis Data",
+        "signer": {
+            "jabatan": "Analis Data",
+            "nama": "Sari Wulandari",
+            "nik": "7371010202960002",
+            "signer_id": "SIG-SARI-002",
+            "unit": "Divisi Riset",
+            "username": "sari"
+        },
+        "signature": "680863c4f1361029c63d5de4018fd36691d5f1deeef000c159f7ac3a1cffb056",
+        "doc_sha256": "4c713b1c15ab1ca9de87f7a0b8aa24ce3a998c2bb306f7f6180f8ec9df30dfc0",
+        "created_by": "budi",
+        "created_at": "2026-12-18T07:15:35+01:00"
+    },
+    {
+        "id_surat": "DOC-A8515235",
+        "nomor_surat": "SRT\/2026\/12\/383",
+        "tanggal_surat": "2026-12-20",
+        "perihal": "ddfgd",
+        "penerima": "sfdg",
+        "isi_surat": "fgdf",
+        "marked_jabatan": "Staf Operasional",
+        "signer": {
+            "jabatan": "Staf Operasional",
+            "nama": "Budi Santoso",
+            "nik": "7371010101950001",
+            "signer_id": "SIG-BUDI-001",
+            "unit": "Divisi Teknologi",
+            "username": "budi"
+        },
+        "signature": "915949cafc134dc70f273b48e97ede930500f339bac20021f6af1d00c8f4a801",
+        "doc_sha256": "65821fba729b4fe72cda0c1061b6967e20252aaed740a43b1130b65e1b8acf16",
+        "created_by": "budi",
+        "created_at": "2026-12-20T15:07:06+01:00"
+    }
+]

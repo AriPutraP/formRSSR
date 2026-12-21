@@ -1,0 +1,20 @@
+[
+  {
+    "signer_id": "SIG-BUDI-001",
+    "username": "budi",
+    "password": "123",
+    "nama": "Budi Santoso",
+    "nik": "7371010101950001",
+    "jabatan": "Staf Operasional",
+    "unit": "Divisi Teknologi"
+  },
+  {
+    "signer_id": "SIG-SARI-002",
+    "username": "sari",
+    "password": "456",
+    "nama": "Sari Wulandari",
+    "nik": "7371010202960002",
+    "jabatan": "Analis Data",
+    "unit": "Divisi Riset"
+  }
+]
